@@ -80,11 +80,8 @@ input:checked + label::after{
     left: 48px;
     background-color: black;
 }
-/*
-body#Dark {
-    background-color: aqua;
-}
-header#dark_header, section#dark_sect {
+
+body.Dark header, body.Dark section{
     background-color: black;
     color: white;
 }
